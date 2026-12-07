@@ -9,11 +9,12 @@
 
 ---
 
-## 바로 실행하기 (Google Colab)
+## 바로 실행하기 & 데모 결과 보기 (Google Colab)
 
-아래 배지를 클릭하면 브라우저에서 바로 실행할 수 있습니다.
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DeepFoldProtein/db5.5/blob/main/notebooks/DeepFold3_DB55_Colab.ipynb)
+| 노트북 | 용도 | 링크 |
+| --- | --- | --- |
+| **데모 실행 완료본 (결과 즉시 열람)** | GPU 실행 없이 **모드 A·B·C 실제 실행 결과(DockQ 표, PAE/PDE 플롯, 3D 중첩 프리뷰, 배치 성공률 차트)** 를 바로 확인 | [![View on GitHub](https://img.shields.io/badge/GitHub-결과%20바로%20보기-2EA44F?logo=github)](notebooks/DeepFold3_DB55_Demo_Executed.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DeepFoldProtein/db5.5/blob/main/notebooks/DeepFold3_DB55_Demo_Executed.ipynb) |
+| **평가용 빈 노트북 (직접 실행)** | 깨끗한 상태에서 원하는 DB5.5 타겟 또는 임의 서열을 직접 실행 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DeepFoldProtein/db5.5/blob/main/notebooks/DeepFold3_DB55_Colab.ipynb) |
 
 ### Colab 실행 순서
 1. 상단 메뉴에서 **`런타임` → `런타임 유형 변경` → `GPU`** (T4 / L4 / A100)를 선택합니다.
@@ -31,7 +32,8 @@
 
 | 구성 요소 | 위치 | 설명 |
 | --- | --- | --- |
-| **Colab 평가 노트북** | [`notebooks/DeepFold3_DB55_Colab.ipynb`](notebooks/DeepFold3_DB55_Colab.ipynb) | 원클릭 GPU 추론 · DockQ 평가 · 3D 중첩 시각화 |
+| **Colab 평가 노트북 (직접 실행용)** | [`notebooks/DeepFold3_DB55_Colab.ipynb`](notebooks/DeepFold3_DB55_Colab.ipynb) | 원클릭 GPU 추론 · DockQ 평가 · 3D 중첩 시각화 |
+| **Colab 데모 실행 완료본** | [`notebooks/DeepFold3_DB55_Demo_Executed.ipynb`](notebooks/DeepFold3_DB55_Demo_Executed.ipynb) | 모드 A(`1M27`)·모드 B(5개 배치, Top-1 평균 DockQ `0.705`)·모드 C(실시간 MSA) 실제 실행 결과 포함 |
 | **타겟 메타데이터** | [`data/targets.csv`](data/targets.csv), [`data/chain_map.csv`](data/chain_map.csv) | 257개 복합체의 분류·난이도·길이·Receptor/Ligand 체인 매핑·템플릿 cutoff 일자 |
 | **평가 및 다운로드 스크립트** | [`scripts/fetch_target.py`](scripts/fetch_target.py), [`scripts/eval_dockq.py`](scripts/eval_dockq.py) | HF 타겟 번들 자동 다운로드 및 CAPRI/DockQ 계산기 |
 | **DB5.5 사전계산 데이터셋** | [`vv137/db5.5`](https://huggingface.co/datasets/vv137/db5.5) (Hugging Face Dataset) | 257개 타겟별 자급형 번들 (`input.df3.json`, `*.a3m`, 60-day cutoff 템플릿 `.cif.gz`, `gt.pdb`) |
