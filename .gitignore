@@ -3,9 +3,11 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 db55_targets/
+db55_predictions/
 outputs/
 *.cif
 *.pdb
 *.png
+!results/figures/*.png
 *.npz
 .DS_Store

@@ -1,0 +1,372 @@
+case,ic1,ic2,cat,difficulty,top1_capri,top1_dockq,oracle_capri,oracle_dockq,mean_dockq,top1_iptm,hits_of_25
+1A2K,A,C,OG,Rigid-body,Incorrect,0.033,Incorrect,0.09,0.0348,0.3501,0
+1A2K,B,C,OG,Rigid-body,Incorrect,0.011,Incorrect,0.193,0.0341,0.3501,0
+1ACB,A,B,EI,Difficult,High,0.882,High,0.897,0.8308,0.7111,25
+1AHW,A,C,AA,Rigid-body,High,0.833,High,0.882,0.8058,0.675,24
+1AHW,B,C,AA,Rigid-body,Medium,0.764,High,0.847,0.7557,0.675,24
+1AK4,A,B,OX,Rigid-body,Medium,0.748,High,0.811,0.673,0.558,22
+1AKJ,A,C,OX,Rigid-body,Medium,0.7503,High,0.809,0.7298,0.6942,24
+1AKJ,A,D,OX,Rigid-body,Medium,0.7385,Medium,0.767,0.5702,0.6942,19
+1AKJ,B,C,OX,Rigid-body,High,0.836,High,0.891,0.8008,0.6942,24
+1AKJ,B,D,OX,Rigid-body,Acceptable,0.4132,Medium,0.588,0.3166,0.6942,19
+1ATN,A,B,OX,Difficult,Medium,0.677,Medium,0.702,0.6315,0.6504,24
+1AVX,A,B,EI,Rigid-body,High,0.8515,High,0.911,0.8373,0.4966,24
+1AY7,A,B,EI,Rigid-body,High,0.886,High,0.915,0.886,0.5829,25
+1AZS,A,C,OG,Rigid-body,Medium,0.7453,Medium,0.764,0.7346,0.8874,25
+1AZS,B,C,OG,Rigid-body,High,0.9257,High,0.936,0.9231,0.8874,25
+1B6C,A,B,OX,Medium Difficulty,Medium,0.537,Medium,0.564,0.5308,0.6428,25
+1BKD,A,B,OG,Difficult,High,0.815,High,0.829,0.8159,0.9513,25
+1BUH,A,B,EI,Rigid-body,Medium,0.713,Medium,0.721,0.7001,0.9254,25
+1BVN,A,B,EI,Rigid-body,High,0.9,High,0.916,0.8999,0.8412,25
+1CGI,A,B,EI,Medium Difficulty,High,0.872,High,0.91,0.8658,0.8841,25
+1CLV,A,B,EI,Rigid-body,High,0.81,High,0.882,0.8315,0.5047,25
+1D6R,A,B,EI,Rigid-body,High,0.893,High,0.893,0.3877,0.3711,10
+1DE4,A,C,OX,Difficult,Medium,0.524,Medium,0.546,0.4876,0.556,24
+1DE4,A,D,OX,Difficult,Incorrect,0.224,Acceptable,0.25,0.1748,0.556,3
+1DFJ,A,B,EI,Rigid-body,Medium,0.781,High,0.807,0.7773,0.7723,25
+1DQJ,A,C,AA,Rigid-body,High,0.809,High,0.951,0.8088,0.8225,25
+1DQJ,B,C,AA,Rigid-body,Medium,0.7919,High,0.887,0.7873,0.8225,25
+1E4K,A,C,OR,Difficult,High,0.8417,High,0.897,0.8038,0.6131,24
+1E4K,B,C,OR,Difficult,Medium,0.7967,High,0.808,0.6877,0.6131,22
+1E6E,A,B,ES,Rigid-body,Medium,0.7483,Medium,0.771,0.7406,0.916,25
+1E6J,A,C,AA,Rigid-body,Incorrect,0.015,Incorrect,0.027,0.0171,0.449,0
+1E6J,B,C,AA,Rigid-body,Incorrect,0.045,Incorrect,0.065,0.029,0.449,0
+1E96,A,B,OG,Rigid-body,High,0.855,High,0.865,0.8427,0.8222,25
+1EAW,A,B,EI,Rigid-body,High,0.852,High,0.852,0.7858,0.4836,24
+1EER,A,B,OR,Difficult,Medium,0.762,Medium,0.788,0.7357,0.6591,24
+1EER,A,C,OR,Difficult,Medium,0.798,High,0.835,0.809,0.6591,25
+1EFN,A,B,OX,Rigid-body,Acceptable,0.425,Medium,0.539,0.4412,0.3693,24
+1EWY,A,B,ES,Rigid-body,Incorrect,0.065,Incorrect,0.128,0.1053,0.4304,0
+1EXB,A,E,OX,Rigid-body,Incorrect,0.167,Incorrect,0.167,0.1373,0.6014,0
+1EXB,A,F,OX,Rigid-body,Incorrect,0.16,Incorrect,0.174,0.1448,0.6014,0
+1EXB,B,G,OX,Rigid-body,Incorrect,0.165,Incorrect,0.168,0.1413,0.6014,0
+1EXB,B,H,OX,Rigid-body,Incorrect,0.161,Incorrect,0.173,0.155,0.6014,0
+1EXB,C,E,OX,Rigid-body,Incorrect,0.157,Incorrect,0.194,0.1605,0.6014,0
+1EXB,C,H,OX,Rigid-body,Incorrect,0.166,Incorrect,0.166,0.1462,0.6014,0
+1EXB,D,F,OX,Rigid-body,Incorrect,0.163,Incorrect,0.167,0.1464,0.6014,0
+1EXB,D,G,OX,Rigid-body,Incorrect,0.161,Incorrect,0.172,0.1542,0.6014,0
+1EZU,A,B,EI,Rigid-body,High,0.9562,High,0.966,0.9176,0.8025,24
+1EZU,A,C,EI,Rigid-body,High,0.926,High,0.943,0.9268,0.8025,25
+1F34,A,B,EI,Rigid-body,Medium,0.63,Medium,0.652,0.618,0.543,25
+1F51,A,C,ER,Rigid-body,Medium,0.788,High,0.827,0.7829,0.7135,25
+1F51,B,C,ER,Rigid-body,Medium,0.775,High,0.827,0.7308,0.7135,23
+1F6M,A,B,ES,Difficult,High,0.801,High,0.839,0.6194,0.3562,18
+1FAK,A,C,OR,Difficult,Medium,0.694,Medium,0.736,0.6994,0.754,25
+1FAK,B,C,OR,Difficult,High,0.884,High,0.934,0.9017,0.754,25
+1FC2,A,B,OX,Medium Difficulty,Medium,0.657,Medium,0.692,0.611,0.4281,23
+1FCC,A,C,OX,Rigid-body,High,0.926,High,0.937,0.9141,0.5989,25
+1FFW,A,B,OX,Rigid-body,High,0.87,High,0.894,0.8346,0.5648,25
+1FLE,A,B,EI,Rigid-body,High,0.86,High,0.884,0.8577,0.692,25
+1FQ1,A,B,ES,Difficult,Acceptable,0.4088,Acceptable,0.478,0.425,0.911,25
+1FQJ,A,B,OG,Rigid-body,High,0.884,High,0.912,0.8803,0.5104,25
+1GCQ,A,B,OX,Rigid-body,Acceptable,0.397,Medium,0.764,0.3875,0.342,23
+1GHQ,A,B,OR,Rigid-body,Incorrect,0.013,Incorrect,0.013,0.013,0.5345,0
+1GL1,A,B,EI,Rigid-body,High,0.8705,High,0.917,0.8687,0.8645,25
+1GLA,A,B,ER,Rigid-body,Incorrect,0.014,Incorrect,0.014,0.0052,0.2253,0
+1GP2,A,B,OG,Medium Difficulty,High,0.8065,High,0.816,0.8065,0.9355,25
+1GPW,A,B,OX,Rigid-body,Medium,0.683,Medium,0.7,0.6653,0.8974,25
+1GRN,A,B,OG,Medium Difficulty,Medium,0.567,Medium,0.575,0.5632,0.861,25
+1GXD,A,B,EI,Rigid-body,Acceptable,0.482,Medium,0.496,0.4512,0.7563,25
+1H1V,A,B,OX,Difficult,Incorrect,0.054,Acceptable,0.33,0.0647,0.1968,2
+1H9D,A,B,OX,Rigid-body,High,0.9344,High,0.942,0.9344,0.879,25
+1HCF,A,C,OR,Rigid-body,Medium,0.555,Medium,0.656,0.6146,0.7127,25
+1HCF,B,C,OR,Rigid-body,High,0.884,High,0.918,0.8548,0.7127,24
+1HE1,A,B,OG,Rigid-body,High,0.842,High,0.854,0.7264,0.6594,23
+1HE8,A,B,OG,Medium Difficulty,High,0.806,High,0.828,0.7858,0.9365,25
+1HIA,A,C,EI,Rigid-body,High,0.8093,High,0.835,0.7997,0.8071,25
+1HIA,B,C,EI,Rigid-body,High,0.8683,High,0.89,0.8524,0.8071,25
+1I2M,A,B,OG,Medium Difficulty,Medium,0.518,Medium,0.538,0.5235,0.7708,25
+1I4D,A,C,OG,Rigid-body,Incorrect,0.009,Incorrect,0.014,0.009,0.4926,0
+1I4D,B,C,OG,Rigid-body,Incorrect,0.011,Incorrect,0.013,0.011,0.4926,0
+1IB1,A,C,OX,Medium Difficulty,Incorrect,0.055,Acceptable,0.45,0.1318,0.4334,6
+1IB1,B,C,OX,Medium Difficulty,Incorrect,0.02,Acceptable,0.32,0.0826,0.4334,5
+1IBR,A,B,OG,Difficult,High,0.8768,High,0.898,0.883,0.9024,25
+1IJK,A,C,ER,Medium Difficulty,Incorrect,0.006,Medium,0.642,0.1215,0.3136,5
+1IJK,B,C,ER,Medium Difficulty,Incorrect,0.006,Acceptable,0.441,0.0908,0.3136,5
+1IRA,A,B,OR,Difficult,Medium,0.7565,High,0.814,0.7695,0.9215,25
+1J2J,A,B,OG,Rigid-body,High,0.8435,High,0.858,0.708,0.5148,21
+1JIW,A,B,EI,Medium Difficulty,High,0.9273,High,0.938,0.9216,0.7569,25
+1JK9,A,B,ES,Difficult,Medium,0.704,Medium,0.714,0.686,0.6776,25
+1JMO,A,C,ER,Difficult,Acceptable,0.237,Acceptable,0.251,0.1941,0.5433,13
+1JPS,A,C,AA,Rigid-body,Medium,0.754,Medium,0.788,0.7204,0.5671,25
+1JPS,B,C,AA,Rigid-body,Medium,0.653,Medium,0.707,0.6435,0.5671,25
+1JTD,A,B,EI,Rigid-body,Incorrect,0.007,Incorrect,0.03,0.0073,0.1527,0
+1JTG,A,B,EI,Rigid-body,High,0.804,High,0.815,0.7857,0.6599,25
+1JWH,A,C,ER,Rigid-body,Medium,0.7039,Medium,0.736,0.7115,0.8278,25
+1JWH,B,C,ER,Rigid-body,Medium,0.5518,Medium,0.582,0.5558,0.8278,25
+1JZD,A,C,ER,Difficult,High,0.843,High,0.864,0.646,0.7065,20
+1JZD,B,C,ER,Difficult,High,0.81,High,0.829,0.806,0.7065,25
+1K5D,A,C,OG,Medium Difficulty,High,0.852,High,0.854,0.838,0.7996,25
+1K74,A,C,OR,Rigid-body,High,0.913,High,0.923,0.8527,0.7966,25
+1KAC,A,B,OR,Rigid-body,Incorrect,0.046,Incorrect,0.051,0.0371,0.1699,0
+1KKL,A,D,ES,Medium Difficulty,High,0.9205,High,0.933,0.877,0.6911,24
+1KKL,C,D,ES,Medium Difficulty,High,0.9365,High,0.943,0.9276,0.6911,25
+1KLU,A,C,OX,Rigid-body,High,0.951,High,0.954,0.9368,0.7062,25
+1KTZ,A,B,OR,Rigid-body,Incorrect,0.075,Medium,0.653,0.0903,0.1957,1
+1KXP,A,B,OX,Rigid-body,High,0.87,High,0.881,0.8698,0.9503,25
+1LFD,A,B,OG,Medium Difficulty,High,0.89,High,0.892,0.8693,0.5377,25
+1M10,A,B,ER,Medium Difficulty,High,0.811,High,0.84,0.8086,0.596,25
+1M27,A,C,OX,Rigid-body,Medium,0.764,High,0.813,0.6976,0.519,22
+1MAH,A,B,EI,Rigid-body,Incorrect,0.011,Acceptable,0.47,0.0473,0.1774,1
+1ML0,A,C,OR,Rigid-body,Incorrect,0.021,Incorrect,0.023,0.0144,0.1955,0
+1ML0,B,C,OR,Rigid-body,Incorrect,0.049,Incorrect,0.06,0.0492,0.1955,0
+1MLC,A,C,AA,Rigid-body,Incorrect,0.039,Incorrect,0.052,0.0396,0.6042,0
+1MLC,B,C,AA,Rigid-body,Incorrect,0.039,Incorrect,0.053,0.0405,0.6042,0
+1MQ8,A,B,OX,Medium Difficulty,Medium,0.764,Medium,0.772,0.7511,0.5483,25
+1N2C,A,E,OX,Medium Difficulty,High,0.8,High,0.873,0.8123,0.7555,25
+1N2C,A,F,OX,Medium Difficulty,High,0.802,High,0.802,0.4682,0.7555,16
+1N2C,B,E,OX,Medium Difficulty,Medium,0.71,High,0.827,0.7544,0.7555,24
+1N2C,B,F,OX,Medium Difficulty,High,0.827,High,0.827,0.4986,0.7555,16
+1NW9,A,B,ER,Medium Difficulty,Incorrect,0.025,Incorrect,0.036,0.0186,0.1979,0
+1OC0,A,B,ER,Rigid-body,High,0.938,High,0.964,0.9406,0.5859,25
+1OFU,A,C,OX,Rigid-body,High,0.851,High,0.875,0.8445,0.6641,25
+1OPH,A,B,EI,Rigid-body,Medium,0.67,Medium,0.673,0.6394,0.789,25
+1OYV,A,B,EI,Rigid-body,Incorrect,0.03,Medium,0.5,0.0478,0.5947,1
+1PPE,A,B,EI,Rigid-body,High,0.9402,High,0.949,0.9402,0.9334,25
+1PVH,A,B,OR,Rigid-body,High,0.951,High,0.958,0.9389,0.5999,25
+1PXV,A,B,EI,Difficult,Medium,0.751,High,0.857,0.8145,0.6746,25
+1QA9,A,B,OX,Rigid-body,High,0.859,High,0.87,0.7768,0.5574,23
+1R0R,A,B,EI,Rigid-body,High,0.872,High,0.897,0.8528,0.6524,25
+1R6Q,A,B,ER,Medium Difficulty,High,0.881,High,0.911,0.8912,0.9235,25
+1R8S,A,B,OG,Difficult,Medium,0.641,Medium,0.656,0.635,0.7759,25
+1RKE,A,B,OX,Difficult,Medium,0.5,Medium,0.51,0.493,0.7935,25
+1RLB,A,E,OX,Rigid-body,Medium,0.609,Medium,0.707,0.4723,0.5575,20
+1RLB,B,E,OX,Rigid-body,Medium,0.761,High,0.809,0.6192,0.5575,20
+1RLB,C,E,OX,Rigid-body,Medium,0.766,High,0.843,0.6707,0.5575,22
+1RV6,A,C,OR,Rigid-body,Medium,0.681,Medium,0.738,0.68,0.6636,24
+1RV6,B,C,OR,Rigid-body,Medium,0.729,Medium,0.795,0.7679,0.6636,25
+1S1Q,A,B,OX,Rigid-body,High,0.914,High,0.914,0.9049,0.7314,25
+1S78,A,C,AA,Rigid-body,Incorrect,0.008,Incorrect,0.012,0.0082,0.3865,0
+1S78,B,C,AA,Rigid-body,Incorrect,0.009,Incorrect,0.01,0.0085,0.3865,0
+1SBB,A,B,OR,Rigid-body,Incorrect,0.007,Incorrect,0.015,0.0071,0.179,0
+1SYX,A,B,OX,Medium Difficulty,High,0.921,High,0.932,0.903,0.7716,25
+1T6B,A,B,OR,Rigid-body,Incorrect,0.003,Incorrect,0.012,0.0039,0.3678,0
+1TMQ,A,B,EI,Rigid-body,Incorrect,0.05,Medium,0.763,0.0578,0.1277,1
+1UDI,A,B,EI,Rigid-body,Medium,0.782,High,0.827,0.7575,0.5976,24
+1US7,A,B,ER,Rigid-body,Medium,0.69,Medium,0.734,0.685,0.7154,25
+1VFB,A,C,AA,Rigid-body,Incorrect,0.029,Incorrect,0.031,0.0206,0.5208,0
+1VFB,B,C,AA,Rigid-body,Incorrect,0.03,Incorrect,0.069,0.0234,0.5208,0
+1WDW,A,C,ER,Rigid-body,Medium,0.7795,Medium,0.793,0.7746,0.8682,25
+1WEJ,A,C,AA,Rigid-body,Medium,0.785,High,0.914,0.7114,0.7187,24
+1WEJ,B,C,AA,Rigid-body,High,0.835,High,0.872,0.7197,0.7187,24
+1WQ1,A,B,OG,Medium Difficulty,High,0.8166,High,0.842,0.8166,0.9308,25
+1XD3,A,B,OX,Rigid-body,High,0.9065,High,0.912,0.9048,0.8579,25
+1XQS,A,B,OX,Medium Difficulty,High,0.8849,High,0.901,0.8878,0.9183,25
+1XU1,A,D,OR,Rigid-body,Medium,0.787,High,0.92,0.7723,0.5952,22
+1XU1,C,D,OR,Rigid-body,High,0.838,High,0.877,0.8187,0.5952,24
+1Y64,A,B,OX,Difficult,Medium,0.6135,Medium,0.658,0.613,0.8025,24
+1YVB,A,B,EI,Rigid-body,High,0.8995,High,0.926,0.9098,0.7213,25
+1Z0K,A,B,OG,Rigid-body,Medium,0.795,High,0.823,0.7611,0.5709,24
+1Z5Y,A,B,ES,Rigid-body,Medium,0.742,Medium,0.764,0.7115,0.7306,25
+1ZHH,A,B,OR,Rigid-body,Incorrect,0.022,Acceptable,0.481,0.073,0.5185,3
+1ZHI,A,B,OX,Rigid-body,High,0.9005,High,0.913,0.8999,0.7834,25
+1ZLI,A,B,EI,Difficult,High,0.891,High,0.91,0.89,0.7588,25
+1ZM4,A,B,ES,Medium Difficulty,Acceptable,0.383,Acceptable,0.433,0.3719,0.7191,24
+2A1A,A,B,ES,Rigid-body,Medium,0.791,Medium,0.792,0.7629,0.6152,25
+2A5T,A,B,OX,Rigid-body,High,0.8915,High,0.918,0.884,0.8277,25
+2A9K,A,B,ES,Rigid-body,Incorrect,0.011,Incorrect,0.013,0.0112,0.3707,0
+2ABZ,A,B,EI,Rigid-body,High,0.8965,High,0.905,0.8911,0.6327,25
+2AJF,A,B,OR,Rigid-body,Incorrect,0.007,Incorrect,0.021,0.0068,0.1134,0
+2AYO,A,B,ER,Rigid-body,High,0.8313,High,0.838,0.8309,0.9454,25
+2B42,A,B,EI,Rigid-body,High,0.8855,High,0.93,0.8551,0.5234,24
+2B4J,A,C,OX,Rigid-body,High,0.969,High,0.983,0.8912,0.6466,23
+2B4J,B,C,OX,Rigid-body,High,0.924,High,0.949,0.8118,0.6466,22
+2BTF,A,B,OX,Rigid-body,High,0.901,High,0.923,0.9075,0.9097,25
+2C0L,A,B,OX,Difficult,High,0.813,High,0.884,0.8392,0.749,25
+2CFH,A,B,OX,Medium Difficulty,Medium,0.6579,Medium,0.672,0.6571,0.9247,25
+2DD8,A,C,AA,Medium Difficulty,Incorrect,0.022,Incorrect,0.075,0.0268,0.4043,0
+2DD8,B,C,AA,Medium Difficulty,Incorrect,0.035,Incorrect,0.089,0.0338,0.4043,0
+2FD6,A,C,AA,Rigid-body,High,0.807,High,0.901,0.7958,0.7216,25
+2FD6,B,C,AA,Rigid-body,High,0.814,High,0.93,0.8022,0.7216,25
+2FJG,A,C,AA,Difficult,Incorrect,0.097,Incorrect,0.098,0.0605,0.4962,0
+2FJG,A,D,AA,Difficult,Incorrect,0.035,Incorrect,0.056,0.0348,0.4962,0
+2FJG,B,C,AA,Difficult,Incorrect,0.04,Incorrect,0.044,0.0355,0.4962,0
+2FJG,B,D,AA,Difficult,Incorrect,0.018,Incorrect,0.036,0.0212,0.4962,0
+2FJU,A,B,OG,Rigid-body,Acceptable,0.431,Acceptable,0.469,0.4285,0.772,25
+2G77,A,B,OG,Rigid-body,High,0.879,High,0.902,0.884,0.8462,25
+2GAF,A,B,ER,Rigid-body,Medium,0.789,High,0.833,0.8018,0.8504,25
+2GTP,A,B,OG,Rigid-body,High,0.8963,High,0.921,0.8957,0.9072,25
+2H7V,A,B,OG,Medium Difficulty,Medium,0.7838,Medium,0.798,0.7743,0.8223,25
+2HLE,A,B,OR,Rigid-body,High,0.811,High,0.84,0.7844,0.6445,25
+2HQS,A,B,OX,Rigid-body,High,0.8768,High,0.885,0.8756,0.8741,25
+2HRK,A,B,OX,Medium Difficulty,High,0.92,High,0.929,0.9198,0.9307,25
+2I25,A,B,AS,Rigid-body,Incorrect,0.011,Incorrect,0.061,0.0127,0.0981,0
+2I9B,A,B,OR,Difficult,Medium,0.6787,Medium,0.714,0.6672,0.7679,25
+2IDO,A,B,ES,Difficult,High,0.904,High,0.931,0.9178,0.8991,25
+2J0T,A,B,EI,Rigid-body,High,0.898,High,0.904,0.8528,0.5566,24
+2J7P,A,B,OX,Difficult,High,0.8921,High,0.905,0.8922,0.9225,25
+2MTA,A,C,ES,Rigid-body,Medium,0.499,Medium,0.549,0.4121,0.5584,21
+2MTA,B,C,ES,Rigid-body,Acceptable,0.414,Medium,0.695,0.502,0.5584,21
+2NZ8,A,B,ER,Medium Difficulty,High,0.8907,High,0.902,0.8907,0.9512,25
+2O3B,A,B,EI,Difficult,High,0.948,High,0.948,0.9304,0.5835,25
+2O8V,A,B,ES,Rigid-body,Acceptable,0.316,Acceptable,0.325,0.3126,0.8581,25
+2OOB,A,B,ES,Rigid-body,Incorrect,0.017,Incorrect,0.019,0.0177,0.1491,0
+2OOR,A,C,ER,Rigid-body,High,0.8973,High,0.919,0.8857,0.8242,25
+2OOR,B,C,ER,Rigid-body,High,0.8725,High,0.89,0.7302,0.8242,21
+2OT3,A,B,ER,Difficult,Medium,0.7777,High,0.803,0.7814,0.8577,25
+2OUL,A,B,EI,Rigid-body,High,0.923,High,0.94,0.8921,0.6837,24
+2OZA,A,B,OX,Medium Difficulty,Incorrect,0.182,Acceptable,0.293,0.188,0.8264,3
+2PCC,A,B,ES,Rigid-body,High,0.86,High,0.915,0.888,0.663,25
+2SIC,A,B,EI,Rigid-body,High,0.942,High,0.942,0.9114,0.7351,25
+2SNI,A,B,EI,Rigid-body,High,0.802,High,0.838,0.8028,0.6759,25
+2UUY,A,B,EI,Rigid-body,High,0.921,High,0.926,0.9005,0.7608,25
+2VDB,A,B,OX,Rigid-body,High,0.9108,High,0.921,0.9108,0.968,25
+2VIS,A,C,AA,Rigid-body,Incorrect,0.015,Incorrect,0.212,0.0216,0.4049,0
+2VIS,B,C,AA,Rigid-body,Incorrect,0.06,Acceptable,0.261,0.057,0.4049,1
+2VXT,A,C,AA,Rigid-body,High,0.8873,High,0.919,0.9015,0.8365,25
+2VXT,B,C,AA,Rigid-body,Medium,0.6143,Medium,0.659,0.6218,0.8365,25
+2W9E,A,C,AA,Rigid-body,Incorrect,0.058,Incorrect,0.068,0.0594,0.6589,0
+2W9E,B,C,AA,Rigid-body,Incorrect,0.19,Incorrect,0.206,0.1922,0.6589,0
+2X9A,A,B,OR,Rigid-body,High,0.946,High,0.953,0.9399,0.8346,25
+2YVJ,A,B,ER,Rigid-body,Acceptable,0.364,Acceptable,0.402,0.3682,0.6305,25
+2Z0E,A,B,ER,Medium Difficulty,High,0.8351,High,0.854,0.832,0.8437,25
+3A4S,A,B,EI,Rigid-body,High,0.826,High,0.852,0.8347,0.6789,25
+3AAA,A,C,OX,Medium Difficulty,High,0.8623,High,0.878,0.8676,0.8901,25
+3AAA,B,C,OX,Medium Difficulty,High,0.8587,High,0.879,0.8612,0.8901,25
+3AAD,A,B,OX,Difficult,Incorrect,0.024,Incorrect,0.032,0.0234,0.6002,0
+3BIW,A,B,OX,Rigid-body,Incorrect,0.017,Incorrect,0.039,0.0242,0.2658,0
+3BP8,A,C,OX,Rigid-body,Acceptable,0.26,Acceptable,0.486,0.33,0.5737,19
+3BX7,A,B,OX,Medium Difficulty,Medium,0.581,Medium,0.599,0.5262,0.3902,23
+3CPH,A,B,OG,Medium Difficulty,Acceptable,0.335,Acceptable,0.353,0.325,0.6,25
+3D5S,A,B,OX,Rigid-body,High,0.849,High,0.864,0.8484,0.5904,25
+3DAW,A,B,OX,Medium Difficulty,Medium,0.79,High,0.802,0.7752,0.8793,25
+3EO1,A,C,AA,Medium Difficulty,High,0.873,High,0.937,0.8798,0.5966,25
+3EO1,B,C,AA,Medium Difficulty,Medium,0.726,High,0.845,0.788,0.5966,25
+3EO1,B,D,AA,Medium Difficulty,Medium,0.662,Medium,0.792,0.6087,0.5966,21
+3EOA,A,C,AA,Rigid-body,Incorrect,0.033,Incorrect,0.045,0.0335,0.5457,0
+3EOA,B,C,AA,Rigid-body,Incorrect,0.033,Incorrect,0.05,0.0344,0.5457,0
+3F1P,A,B,OX,Difficult,Incorrect,0.011,Incorrect,0.012,0.0118,0.7437,0
+3FN1,A,B,ER,Difficult,High,0.904,High,0.906,0.8899,0.6011,25
+3G6D,A,C,AA,Medium Difficulty,High,0.898,High,0.909,0.7859,0.6863,25
+3G6D,B,C,AA,Medium Difficulty,Medium,0.711,Medium,0.726,0.5768,0.6863,25
+3H11,A,C,ER,Difficult,Incorrect,0.222,Medium,0.754,0.3302,0.571,11
+3H2V,A,B,OX,Rigid-body,Incorrect,0.009,Incorrect,0.011,0.0095,0.1223,0
+3HI6,A,C,AA,Medium Difficulty,Incorrect,0.047,Incorrect,0.156,0.0478,0.5128,0
+3HI6,B,C,AA,Medium Difficulty,Incorrect,0.037,Incorrect,0.119,0.0414,0.5128,0
+3HMX,A,C,AA,Rigid-body,High,0.804,High,0.862,0.7948,0.5511,25
+3HMX,B,C,AA,Rigid-body,Medium,0.774,High,0.854,0.772,0.5511,25
+3K75,A,B,ER,Rigid-body,High,0.9248,High,0.938,0.9254,0.8757,25
+3L5W,A,C,AA,Medium Difficulty,Medium,0.713,High,0.859,0.7374,0.7659,25
+3L5W,B,C,AA,Medium Difficulty,Medium,0.755,High,0.846,0.7711,0.7659,25
+3L89,A,D,OR,Difficult,High,0.863,High,0.882,0.7519,0.6738,23
+3L89,B,D,OR,Difficult,High,0.945,High,0.947,0.826,0.6738,22
+3LVK,A,C,ER,Rigid-body,High,0.8713,High,0.886,0.8718,0.805,25
+3LVK,B,C,ER,Rigid-body,Medium,0.5748,Medium,0.684,0.5361,0.805,24
+3MJ9,A,C,AA,Rigid-body,Incorrect,0.096,Incorrect,0.096,0.0283,0.3956,0
+3MJ9,B,C,AA,Rigid-body,Incorrect,0.075,Incorrect,0.081,0.0258,0.3956,0
+3MXW,A,C,AA,Rigid-body,Incorrect,0.027,High,0.812,0.0624,0.5544,1
+3MXW,B,C,AA,Rigid-body,Incorrect,0.144,High,0.835,0.0998,0.5544,1
+3P57,A,C,OX,Rigid-body,Incorrect,0.033,Incorrect,0.05,0.0256,0.394,0
+3P57,B,C,OX,Rigid-body,Incorrect,0.019,Incorrect,0.052,0.0174,0.394,0
+3PC8,A,B,ER,Rigid-body,High,0.8515,High,0.893,0.8513,0.768,25
+3R9A,A,C,OR,Medium Difficulty,Medium,0.512,Medium,0.587,0.5314,0.7767,25
+3RJQ,A,B,AA,Medium Difficulty,Incorrect,0.01,Incorrect,0.052,0.0189,0.1003,0
+3RVW,A,C,AA,Rigid-body,Incorrect,0.007,Incorrect,0.059,0.0088,0.4566,0
+3RVW,B,C,AA,Rigid-body,Incorrect,0.006,Incorrect,0.154,0.012,0.4566,0
+3S9D,A,B,OR,Medium Difficulty,High,0.8865,High,0.887,0.8536,0.6804,25
+3SE8,A,C,AA,Rigid-body,High,0.863,High,0.91,0.8719,0.8512,25
+3SE8,B,C,AA,Rigid-body,High,0.8812,High,0.91,0.8736,0.8512,25
+3SGQ,A,B,EI,Rigid-body,High,0.931,High,0.955,0.9271,0.6153,25
+3SZK,A,C,OX,Medium Difficulty,Incorrect,0.042,Incorrect,0.046,0.0366,0.5187,0
+3U7Y,A,C,AA,Rigid-body,High,0.87,High,0.891,0.8482,0.816,25
+3U7Y,B,C,AA,Rigid-body,High,0.8335,High,0.878,0.8018,0.816,25
+3V6Z,A,C,AA,Medium Difficulty,Incorrect,0.031,Incorrect,0.051,0.0326,0.5259,0
+3V6Z,B,C,AA,Medium Difficulty,Incorrect,0.029,Incorrect,0.034,0.0299,0.5259,0
+3VLB,A,B,EI,Rigid-body,High,0.942,High,0.943,0.9199,0.7454,25
+3WD5,A,C,AA,Rigid-body,High,0.887,High,0.916,0.7604,0.5326,22
+3WD5,A,E,AA,Rigid-body,High,0.93,High,0.93,0.7755,0.5326,22
+3WD5,B,C,AA,Rigid-body,High,0.812,High,0.822,0.6749,0.5326,22
+4CPA,A,B,EI,Rigid-body,High,0.8925,High,0.918,0.9049,0.9116,25
+4DN4,A,C,AA,Rigid-body,Medium,0.694,High,0.822,0.7008,0.7831,25
+4DN4,B,C,AA,Rigid-body,Medium,0.606,High,0.802,0.613,0.7831,25
+4DW2,A,C,AA,Difficult,Incorrect,0.055,Incorrect,0.146,0.0675,0.4599,0
+4DW2,B,C,AA,Difficult,Incorrect,0.016,Incorrect,0.082,0.0174,0.4599,0
+4ETQ,A,C,AA,Medium Difficulty,Acceptable,0.483,Medium,0.494,0.3812,0.587,23
+4ETQ,B,C,AA,Medium Difficulty,Medium,0.545,Medium,0.616,0.4516,0.587,23
+4FP8,A,C,AA,Rigid-body,Incorrect,0.028,Incorrect,0.15,0.0415,0.4633,0
+4FQI,A,C,AA,Rigid-body,High,0.8713,High,0.968,0.9035,0.6397,25
+4FQI,A,D,AA,Rigid-body,High,0.8433,High,0.951,0.8872,0.6397,25
+4FQI,B,D,AA,Rigid-body,High,0.8147,High,0.928,0.8059,0.6397,25
+4FZA,A,B,ER,Medium Difficulty,Medium,0.7274,Medium,0.746,0.7251,0.9257,25
+4G6J,A,C,AA,Rigid-body,High,0.867,High,0.936,0.8838,0.7878,25
+4G6J,B,C,AA,Rigid-body,Medium,0.764,High,0.849,0.7954,0.7878,25
+4G6M,A,C,AA,Rigid-body,Incorrect,0.0465,High,0.896,0.1454,0.5388,3
+4G6M,B,C,AA,Rigid-body,Incorrect,0.047,High,0.91,0.1576,0.5388,4
+4GAM,A,G,ER,Difficult,High,0.841,High,0.852,0.8343,0.8161,25
+4GAM,B,G,ER,Difficult,High,0.813,High,0.868,0.8218,0.8161,25
+4GAM,C,G,ER,Difficult,Medium,0.747,Medium,0.786,0.7544,0.8161,25
+4GAM,D,G,ER,Difficult,High,0.858,High,0.924,0.8881,0.8161,25
+4GXU,A,C,AA,Rigid-body,Incorrect,0.101,Incorrect,0.136,0.0548,0.3513,0
+4GXU,A,E,AA,Rigid-body,Incorrect,0.022,Acceptable,0.393,0.0696,0.3513,3
+4GXU,B,C,AA,Rigid-body,Incorrect,0.014,Incorrect,0.13,0.0369,0.3513,0
+4H03,A,B,ES,Rigid-body,Incorrect,0.022,Acceptable,0.322,0.0668,0.2305,4
+4HX3,A,C,EI,Rigid-body,High,0.901,High,0.916,0.8703,0.6508,24
+4HX3,B,C,EI,Rigid-body,Medium,0.694,High,0.868,0.6242,0.6508,21
+4IZ7,A,B,EI,Medium Difficulty,Medium,0.7,Medium,0.731,0.6944,0.7673,25
+4JCV,B,E,OX,Medium Difficulty,Acceptable,0.41,Acceptable,0.434,0.3987,0.5588,25
+4JCV,C,E,OX,Medium Difficulty,Medium,0.61,Medium,0.622,0.6016,0.5588,25
+4JCV,D,E,OX,Medium Difficulty,Medium,0.698,Medium,0.722,0.6875,0.5588,25
+4LW4,A,C,ES,Medium Difficulty,Medium,0.616,Medium,0.63,0.6074,0.8743,25
+4LW4,B,C,ES,Medium Difficulty,Medium,0.59,Medium,0.609,0.5236,0.8743,25
+4M3K,A,B,AS,Medium Difficulty,Incorrect,0.014,Incorrect,0.014,0.012,0.1571,0
+4M5Z,A,C,AA,Rigid-body,High,0.8555,High,0.924,0.8702,0.713,25
+4M5Z,B,C,AA,Rigid-body,Medium,0.7895,High,0.819,0.7922,0.713,25
+4M76,A,B,OR,Rigid-body,High,0.834,High,0.886,0.8482,0.6664,25
+4POU,A,B,AS,Medium Difficulty,Incorrect,0.01,Incorrect,0.021,0.011,0.0948,0
+4Y7M,A,B,AS,Rigid-body,Incorrect,0.004,Incorrect,0.023,0.0069,0.1373,0
+5C7X,A,C,AA,Difficult,Medium,0.595,High,0.804,0.6091,0.7154,25
+5C7X,B,C,AA,Difficult,Acceptable,0.444,Medium,0.714,0.4654,0.7154,25
+5CBA,A,C,AA,Medium Difficulty,Medium,0.715,Medium,0.764,0.729,0.7123,25
+5CBA,B,C,AA,Medium Difficulty,Medium,0.644,Medium,0.744,0.6638,0.7123,25
+5E5M,A,B,AS,Medium Difficulty,Incorrect,0.012,Incorrect,0.016,0.0125,0.1997,0
+5GRJ,A,C,AA,Rigid-body,High,0.823,High,0.849,0.8172,0.5239,25
+5GRJ,B,C,AA,Rigid-body,High,0.82,High,0.88,0.8517,0.5239,25
+5HGG,A,B,AS,Medium Difficulty,Incorrect,0.008,Acceptable,0.293,0.0301,0.092,1
+5HYS,A,D,AA,Medium Difficulty,Incorrect,0.009,Incorrect,0.142,0.0248,0.3241,0
+5HYS,B,C,AA,Medium Difficulty,Incorrect,0.007,Incorrect,0.029,0.0096,0.3241,0
+5HYS,B,D,AA,Medium Difficulty,Incorrect,0.009,Acceptable,0.326,0.0289,0.3241,1
+5JMO,A,B,AS,Rigid-body,Incorrect,0.004,Incorrect,0.035,0.0059,0.1861,0
+5KOV,A,C,AA,Medium Difficulty,Incorrect,0.029,Incorrect,0.169,0.0376,0.2424,0
+5O14,A,C,AA,Rigid-body,Incorrect,0.008,Incorrect,0.07,0.0172,0.4509,0
+5O14,B,C,AA,Rigid-body,Incorrect,0.009,Incorrect,0.062,0.0126,0.4509,0
+5O1R,A,C,AA,Rigid-body,Medium,0.79,High,0.841,0.7973,0.8597,25
+5O1R,B,C,AA,Rigid-body,High,0.902,High,0.928,0.8878,0.8597,25
+5SV3,A,B,AS,Rigid-body,Incorrect,0.136,Incorrect,0.144,0.1328,0.4603,0
+5VNW,A,B,AS,Medium Difficulty,Incorrect,0.003,Incorrect,0.003,0.003,0.3452,0
+5WHK,A,C,AA,Medium Difficulty,Medium,0.64,High,0.933,0.7032,0.5545,25
+5WHK,B,C,AA,Medium Difficulty,Acceptable,0.3315,Medium,0.646,0.4241,0.5545,25
+5WHK,B,D,AA,Medium Difficulty,Incorrect,0.0715,Acceptable,0.455,0.1452,0.5545,6
+5WK3,A,C,AA,Rigid-body,Incorrect,0.142,Incorrect,0.177,0.1502,0.6745,0
+5WK3,B,C,AA,Rigid-body,Incorrect,0.1675,Incorrect,0.19,0.165,0.6745,0
+5WUX,A,C,AA,Rigid-body,Incorrect,0.091,Incorrect,0.103,0.0801,0.4069,0
+5WUX,B,C,AA,Rigid-body,Incorrect,0.105,Incorrect,0.131,0.0948,0.4069,0
+5WUX,B,E,AA,Rigid-body,Incorrect,0.07,Incorrect,0.072,0.0601,0.4069,0
+5X0T,A,C,AA,Rigid-body,High,0.9205,High,0.953,0.9332,0.7792,25
+5X0T,B,C,AA,Rigid-body,High,0.8845,High,0.928,0.9007,0.7792,25
+5Y9J,A,C,AA,Rigid-body,Medium,0.679,High,0.827,0.5978,0.5688,23
+5Y9J,A,D,AA,Rigid-body,Medium,0.631,Medium,0.766,0.507,0.5688,23
+5Y9J,B,C,AA,Rigid-body,Medium,0.638,Medium,0.776,0.5565,0.5688,23
+5Y9J,B,D,AA,Rigid-body,Acceptable,0.426,High,0.898,0.4361,0.5688,23
+6A0Z,A,C,AA,Medium Difficulty,Incorrect,0.219,Acceptable,0.249,0.1108,0.3412,4
+6A0Z,B,C,AA,Medium Difficulty,Incorrect,0.059,Incorrect,0.101,0.0404,0.3412,0
+6A77,A,C,AA,Rigid-body,High,0.8147,High,0.827,0.8,0.8078,25
+6A77,B,C,AA,Rigid-body,High,0.8417,High,0.889,0.8434,0.8078,25
+6AL0,A,C,AA,Medium Difficulty,Acceptable,0.313,Acceptable,0.404,0.2792,0.4899,24
+6AL0,B,C,AA,Medium Difficulty,Acceptable,0.273,Acceptable,0.325,0.2788,0.4899,25
+6B0S,A,C,AA,Rigid-body,Medium,0.731,High,0.941,0.8128,0.7188,25
+6B0S,B,C,AA,Rigid-body,Medium,0.618,High,0.901,0.7233,0.7188,25
+6BPC,A,C,AA,Rigid-body,Incorrect,0.013,Medium,0.677,0.0359,0.4527,1
+6BPC,B,C,AA,Rigid-body,Incorrect,0.008,High,0.846,0.0445,0.4527,1
+6CWG,A,B,AS,Rigid-body,Incorrect,0.025,Incorrect,0.026,0.024,0.2459,0
+6DBG,A,B,AS,Rigid-body,Incorrect,0.048,Acceptable,0.281,0.0832,0.179,3
+6EY6,A,B,AS,Medium Difficulty,Incorrect,0.002,Incorrect,0.022,0.0098,0.3773,0
+6EY6,A,C,AS,Medium Difficulty,Incorrect,0.002,Incorrect,0.032,0.0104,0.3773,0
+6OC3,A,C,AA,Rigid-body,Incorrect,0.032,Incorrect,0.046,0.0336,0.5501,0
+6OC3,B,C,AA,Rigid-body,Incorrect,0.051,Incorrect,0.054,0.0514,0.5501,0
+7CEI,A,B,EI,Rigid-body,High,0.873,High,0.894,0.8811,0.777,25
+BAAD,A,B,OX,Medium Difficulty,Incorrect,0.009,Incorrect,0.025,0.0096,0.6002,0
+BOYV,A,B,EI,Rigid-body,High,0.834,High,0.89,0.7607,0.5947,24
+BP57,A,C,OX,Rigid-body,Incorrect,0.013,Incorrect,0.019,0.0136,0.394,0
+BP57,B,C,OX,Rigid-body,Incorrect,0.012,Incorrect,0.034,0.0226,0.394,0
+CP57,A,C,OX,Rigid-body,Incorrect,0.121,Acceptable,0.371,0.229,0.394,15
+CP57,B,C,OX,Rigid-body,Incorrect,0.101,Acceptable,0.325,0.1854,0.394,8
